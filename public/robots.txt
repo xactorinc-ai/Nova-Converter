@@ -1,0 +1,6 @@
+# Nova Converter robots.txt
+# Replace https://YOUR-DOMAIN-HERE before submitting to Google Search Console.
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-DOMAIN-HERE/sitemap.xml

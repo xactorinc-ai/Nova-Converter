@@ -1,0 +1,6 @@
+{
+  "name": "Nova Converter",
+  "description": "All Your Files. One Place. Free, private, browser-based online file converter for PDF, Word, images, spreadsheets, text, data, and archives—no account required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
